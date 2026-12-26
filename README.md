@@ -10,12 +10,14 @@ Streambox Kino is a completely free, Russian-language media platform for Android
 
 | Платформа / Platform | Последний релиз, указанный на GitHub / Latest documented release |
 | --- | --- |
-| Android Phone | 1.0.239 (239) |
-| Android TV | 1.1.0.311 (311) |
+| Android Phone, планшеты / tablets | 2.4.7 (247) |
+| Android TV, ТВ-приставки | 2.4.7 (247) |
 
-[Релизы и контрольные суммы / Releases and checksums](https://github.com/wildcatprintt-stack/SBX/releases)
+**[Скачать Streambox Kino 2.4.7 — единый APK / Download APK](https://github.com/wildcatprintt-stack/SBX/releases/download/v2.4.7/Streambox-Kino-2.4.7.apk)**
 
-APK-файлы размещаются только после утверждения для публичного распространения. Наличие описания релиза не означает, что APK доступен для скачивания.
+Один APK для Android Phone, планшетов и Android TV; Android 8.0+ (ARM32/ARM64). Размер 35 982 266 байт.
+
+[Релиз и контрольная сумма SHA-256 / Release and checksum](https://github.com/wildcatprintt-stack/SBX/releases/tag/v2.4.7)
 
 ## Экосистема SBX
 
