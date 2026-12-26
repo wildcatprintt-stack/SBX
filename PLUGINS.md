@@ -1,18 +1,9 @@
 # SBX plugin catalog
 
-Streambox Kino uses a modular architecture for Android phones and Android TV. This document describes the planned plugin categories; it is not a download manifest and does not assert that every module is available as a standalone package.
+The official plugin catalog has moved to its own public repository: **[SBX Store](https://github.com/wildcatprintt-stack/SBX-Store)**.
 
-| Category | Purpose |
-| --- | --- |
-| Media provider adapters | Playback integration for authorized services |
-| IPTV | User-provided playlists and EPG |
-| Radio | Internet radio |
-| Themes and fonts | Optional appearance customization |
-| TorrServer | Optional local media integration |
-| VPN | Optional network connectivity |
+For plugin categories, platform compatibility and verified standalone packages when available, use the new store repository.
 
-Only verified, authorized distribution packages should be installed. Plugin compatibility and availability vary by app version and platform. Separate packages will be listed in GitHub Releases when available.
+For Android Phone and Android TV application releases, see [SBX Releases](https://github.com/wildcatprintt-stack/SBX/releases).
 
-The repository contains public documentation and distribution artifacts only. Proprietary implementation, internal configurations and signing credentials are not published. No open-source license is granted by this document.
-
-Project website: https://skino.art/
+This page is retained so links in earlier release notes continue to work. Proprietary implementation and private configurations are not included.
