@@ -19,6 +19,22 @@ Streambox Kino is a completely free, Russian-language media platform for Android
 
 [Релиз и контрольная сумма SHA-256 / Release and checksum](https://github.com/wildcatprintt-stack/SBX/releases/tag/v2.4.7)
 
+## Скриншоты / Screenshots
+
+**Телефон / Phone**
+
+![Главная, ленты и студии](screenshots/SBX-2.4.7-1-home.jpg)
+
+![Карточка фильма, актёры и отзывы](screenshots/SBX-2.4.7-2-card.jpg)
+
+![Меню, настройки и плагины](screenshots/SBX-2.4.7-3-menu-plugins.jpg)
+
+![Радио, магнитофон-заставка и плеер](screenshots/SBX-2.4.7-4-radio-player.jpg)
+
+**Телевизор / Android TV**
+
+![Главная, студия HBO, карточка и плагины на телевизоре](screenshots/SBX-2.4.7-5-tv.jpg)
+
 ## Экосистема SBX
 
 - [SBX Store](https://github.com/wildcatprintt-stack/SBX-Store) — отдельный каталог плагинов.
